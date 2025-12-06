@@ -1,0 +1,26 @@
+streamlit
+openai
+librosa
+soundfile
+pydub
+praat-parselmouth
+numpy
+scipy
+openai-whisper
+python-dotenv
+whisper
+dotenv
+
+
+# If above are not working
+
+# streamlit==1.52.1
+# openai==2.9.0
+# librosa==0.11.0
+# soundfile==0.13.1
+# pydub==0.25.1
+# praat-parselmouth==0.4.7
+# numpy==2.2.6
+# scipy==1.15.3
+# openai-whisper==20250625
+# python-dotenv==1.2.1
